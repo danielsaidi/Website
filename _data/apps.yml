@@ -28,11 +28,11 @@
   appstore: https://itunes.apple.com/app/emoji-picker/id6472487442
   github: git@github.com:kankoda/EmojiPicker.git
 
-- name: Lunchrrrrr
+- name: Lunchr
   image: /assets/icons/lunchrrrrr.png
-  url: https://kankoda.com/apps/lunchrrrrr
-  appstore: https://itunes.apple.com/se/app/lunchrrrrr/id1209779063?l=en&mt=8
-  github: git@github.com:danielsaidi/Lunchrrrrr.git
+  url: https://kankoda.com/apps/lunchr
+  appstore: https://itunes.apple.com/se/app/lunchr/id1209779063?l=en&mt=8
+  github: git@github.com:danielsaidi/Lunchr.git
 
 - name: One Touch Paste
   image: /assets/icons/otp.png
