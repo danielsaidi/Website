@@ -3,17 +3,21 @@
   url: https://appamini.com
   github: git@github.com:danielsaidi/Appamini-Web.git
 
-- name: DanielSaidi
+- name: Daniel Saidi
   url: https://danielsaidi.com
-  github: git@github.com:danielsaidi/Web-DanielSaidi.git
+  github: git@github.com:danielsaidi/Website.git
 
 - name: Kankoda
   url: https://kankoda.com
-  github: git@github.com:Kankoda/Web.git
+  github: git@github.com:Kankoda/Website.git
+
+- name: Kankoda Design
+  url: https://kankoda.com
+  github: git@github.com:Kankoda/WebDesignSystem.git
 
 - name: KeyboardKit
   url: https://keyboardkit.com
-  github: git@github.com:keyboardkit/Keyboardkit-Web.git
+  github: git@github.com:keyboardkit/Website.git
 
 - name: Wally
   url: https://wally.app

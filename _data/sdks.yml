@@ -9,6 +9,8 @@
   repos:
     - name: public
       github: git@github.com:keyboardkit/KeyboardKit.git
+    - name: public-android
+      github: git@github.com:keyboardkit/KeyboardKit-Android.git
     - name: binaries
       github: git@github.com:keyboardkit/KeyboardKit-Binaries.git
     - name: docs
@@ -20,6 +22,22 @@
     - name: src-android
       github: git@github.com:keyboardkit/KeyboardKit-Source-Android.git
 
+- name: Langlot
+  url: https://kankoda.com/sdks/langlot
+  image: /assets/sdks/langlot.png
+  header: /assets/sdks/langlot-header.jpg
+  repos:
+    - name: public
+      github: git@github.com:kankoda/Langlot.git
+    - name: public-android
+      github: git@github.com:kankoda/Langlot-Android.git
+    - name: binaries
+      github: git@github.com:kankoda/Langlot-Binaries.git
+    - name: src
+      github: git@github.com:kankoda/Langlot-Source.git
+    - name: src-android
+      github: git@github.com:kankoda/Langlot-Source-Android.git
+
 - name: LicenseKit
   url: https://kankoda.com/sdks/licensekit
   image: /assets/sdks/licensekit.png
@@ -27,10 +45,14 @@
   repos:
     - name: public
       github: git@github.com:kankoda/LicenseKit.git
+    - name: public-android
+      github: git@github.com:kankoda/LicenseKit-Android.git
     - name: binaries
       github: git@github.com:kankoda/LicenseKit-Binaries.git
     - name: src
       github: git@github.com:kankoda/LicenseKit-Source.git
+    - name: src-android
+      github: git@github.com:kankoda/LicenseKit-Source-Android.git
 
 - name: MediaKit
   url: https://kankoda.com/sdks/mediakit

@@ -10,9 +10,36 @@ post-xcode-tokens: /blog/2026/09/30/optimizing-claude-code-s-xcode-build-token-u
 
 A collection of scripts I use when working with my open-source projects. See [this page]({{page.post-xcode-tokens}}) for a build hook that saves Claude Code tokens when building Xcode.
 
+## Git Diff
+
+This `diff` script can be used to list all nested folders with unpushed changes:
+
+```bash
+#!/bin/bash
+
+for dir in */; do
+  if [ -d "$dir/.git" ]; then
+    changes=()
+
+    if [ -n "$(git -C "$dir" status --porcelain)" ]; then
+      changes+=("uncommitted")
+    fi
+
+    # Commits on any local branch that don't exist on any remote
+    if [ -n "$(git -C "$dir" log --branches --not --remotes --oneline)" ]; then
+      changes+=("unpushed")
+    fi
+
+    if [ ${#changes[@]} -gt 0 ]; then
+      echo "${dir%/}: ${changes[*]}"
+    fi
+  fi
+done
+```
+
 ## Git Update
 
-Save this as a script file, e.g. `update`, make it executable with `chmod +x update`, then run it from a folder with many sub-folder repositories:
+This `update` script can be used to git update all nested folders:
 
 ```bash
 #!/bin/bash
